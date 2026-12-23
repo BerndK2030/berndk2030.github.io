@@ -1,1 +1,5 @@
-# berndk2030.github.io
+# Siam Smart Apps
+
+Download-Seite für die Tester von Smartphone Butler und Travel Explorer: https://berndk2030.github.io
+
+Download page for testers of Smartphone Butler and Travel Explorer.
