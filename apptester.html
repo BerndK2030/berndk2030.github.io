@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>APPTESTER – Smartphone Butler &amp; Travel Explorer</title>
+<meta name="description" content="Zwei neue Android-Apps herunterladen. Drei Knöpfe, etwa 5 Minuten. · Download our two new Android apps. Free test.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Siam Smart Apps">
+<meta property="og:title" content="APPTESTER – Smartphone Butler &amp; Travel Explorer"><meta property="og:description" content="Zwei neue Android-Apps herunterladen. Drei Knöpfe, etwa 5 Minuten. · Download our two new Android apps. Free test.">
+<meta property="og:url" content="https://berndk2030.github.io/APPTESTER"><meta property="og:image" content="https://berndk2030.github.io/vorschau.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Smartphone Butler und Travel Explorer">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/butler-icon.webp">
+<style>@font-face{font-family:Figtree;src:url(/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071a33);--ink:light-dark(#0b1f3a,#eef5ff);--soft:light-dark(#e6f0fd,#0f2b50);--soft2:light-dark(#dcf3f2,#0b3a44);--blue:#0055c9;--teal:#0b7a80;--link:light-dark(#0055c9,#8cc0ff);--sun:#ffc53d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1040px;margin:auto;padding-inline:20px}
+header{background:var(--blue);color:#fff;overflow:hidden}
+header .in{display:grid;grid-template-columns:minmax(0,1fr);gap:0 40px}
+nav{display:flex;gap:8px;padding-top:16px}
+nav button{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:22px;border:2px solid #fff;background:none;color:#fff;cursor:pointer}
+nav button[aria-pressed=true]{background:#fff;color:var(--blue)}
+h1{font-size:clamp(34px,7vw,52px);line-height:1.05;font-weight:800;margin:28px 0 12px;text-wrap:balance}
+header p{margin:0 0 24px;font-size:19px;max-width:34em}
+.pic{height:270px;position:relative}
+.pic img{position:absolute;top:0;width:min(46%,230px);border-radius:22px;box-shadow:0 14px 34px #00183d80}
+.pic img:first-child{left:2%;transform:rotate(-4deg)}.pic img:last-child{right:2%;top:26px;transform:rotate(4deg)}
+@media(min-width:760px){header .in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}nav{grid-column:1/-1}.txt{padding-bottom:36px;align-self:center}.pic{height:400px;margin-top:-20px}}
+h2{font-size:28px;line-height:1.15;font-weight:800;margin:0 0 8px}
+main{padding-block:32px 8px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+li.s{background:var(--soft);border-radius:22px;padding:22px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 18px;align-items:start}
+li.t{background:var(--soft2)}
+li.s>img,.g{width:72px;height:72px;border-radius:16px}.g{background:var(--sun);display:grid;place-items:center}
+li p{margin:0 0 12px}
+@media(max-width:480px){li.s{grid-template-columns:minmax(0,1fr)}}
+.b{display:flex;align-items:center;justify-content:center;min-height:60px;padding:10px 22px;border-radius:16px;background:var(--blue);color:#fff;font-weight:800;font-size:20px;text-decoration:none;text-align:center;max-width:420px;line-height:1.2}
+.t .b{background:var(--teal)}
+.b:focus-visible,button:focus-visible,summary:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+.b.off{background:none;color:var(--ink);border:2px dashed currentColor;font-weight:600;font-size:18px}
+.k{font-size:16px;margin:10px 0 0}
+section{padding-block:28px}
+.fact{background:var(--teal);color:#fff}.fact .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px 32px}
+.fact b{display:block;font-size:34px;line-height:1.1;font-weight:800}
+details{border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);padding:4px 0}
+summary{font-weight:600;min-height:48px;display:flex;align-items:center;cursor:pointer}summary::before{content:"+";font-weight:800;width:28px;color:var(--link)}details[open] summary::before{content:"–"}
+details p{margin:0 0 14px 28px;max-width:40em}
+[data-l]{display:none}:root[lang=de] [data-l=de],:root[lang=en] [data-l=en]{display:block}
+:root[lang=de] span[data-l=de],:root[lang=en] span[data-l=en]{display:inline}
+</style></head><body>
+<header><div class="in">
+<nav aria-label="Sprache / Language"><button id="de" aria-pressed="true">Deutsch</button><button id="en" aria-pressed="false">English</button></nav>
+<div class="txt"><h1><span data-l="de">Unsere zwei Apps herunterladen</span><span data-l="en">Download our two apps</span></h1>
+<p data-l="de">Drei Knöpfe, etwa fünf Minuten. Bitte öffne diese Seite auf deinem Android-Handy.</p>
+<p data-l="en">Three buttons, about five minutes. Please open this page on your Android phone.</p></div>
+<div class="pic"><img src="/butler-bild.webp" alt="Smartphone Butler"><img src="/travel-bild.webp" alt="Travel Explorer"></div>
+</div></header>
+<main class="in"><ol>
+<li class="s"><div class="g" aria-hidden="true"><svg width="44" height="44" viewBox="0 0 44 44" fill="#0b1f3a"><circle cx="15" cy="14" r="7"/><circle cx="31" cy="16" r="5.5"/><path d="M2 38c0-9 5-14 13-14s13 5 13 14zM31 38c0-6-1.500-10-4-12.500 9-2.500 15 3 15 12.500z"/></svg></div><div>
+<h2><span data-l="de">1. Der Testgruppe beitreten</span><span data-l="en">1. Join the tester group</span></h2>
+<p data-l="de">Tippe auf „Gruppe beitreten“. Nimm dabei das Google-Konto, mit dem du auch im Play Store angemeldet bist.</p>
+<p data-l="en">Tap “Join group”. Use the same Google account you use in the Play Store.</p>
+<a class="b" href="https://groups.google.com/g/butler-tester"><span data-l="de">Gruppe öffnen</span><span data-l="en">Open the group</span></a></div></li>
+<li class="s"><img src="/butler-icon.webp" alt=""><div>
+<h2>2. Smartphone Butler</h2>
+<p data-l="de">Macht das Handy einfach: große Knöpfe, Notruf, vorgelesene Erinnerungen und Schutz vor Betrug.</p>
+<p data-l="en">Makes your phone easy: big buttons, emergency call, reminders read aloud and scam protection.</p>
+<div data-app="com.siamsmartapps.butler" data-n="Butler"></div></div></li>
+<li class="s t"><img src="/travel-icon.webp" alt=""><div>
+<h2>3. Travel Explorer</h2>
+<p data-l="de">Plant deine ganze Reise: Flug, Hotel, Etappen, Reisekasse und Tagebuch in einer App.</p>
+<p data-l="en">Plans your whole trip: flight, hotel, stops, budget and diary in one app.</p>
+<div data-app="com.siamsmartapps.travelexplorer" data-n="Travel Explorer"></div></div></li>
+</ol></main>
+<section class="in"><p style="margin:0;max-width:42em" data-l="de">So geht es bei beiden Apps: Es öffnet sich eine Seite von Google. Tippe dort auf „Tester werden“ und danach auf den Link zum Play Store. Dort installierst du die App wie jede andere.</p>
+<p style="margin:0;max-width:42em" data-l="en">It works the same for both apps: a Google page opens. Tap “Become a tester”, then the link to the Play Store. Install the app there like any other.</p></section>
+<section class="fact"><div class="in">
+<div><b><span data-l="de">14 Tage</span><span data-l="en">14 days</span></b><span data-l="de">bitte dabeibleiben und die Apps installiert lassen. Nur dann zählt der Test bei Google.</span><span data-l="en">please stay in and keep the apps installed. Only then does Google count the test.</span></div>
+<div><b><span data-l="de">0 €</span><span data-l="en">€0</span></b><span data-l="de">Die Testversion ist 20 Tage lang vollständig kostenlos. Danach wird nichts abgebucht.</span><span data-l="en">The test version is completely free for 20 days. Nothing is charged afterwards.</span></div>
+<div><b><span data-l="de">Ab und zu öffnen</span><span data-l="en">Open them often</span></b><span data-l="de">Probiere die Apps aus und schreib uns, was gut ist und was hakt.</span><span data-l="en">Try the apps and tell us what works and what doesn’t.</span></div>
+</div></section>
+<section class="in"><h2><span data-l="de">Wenn etwas nicht klappt</span><span data-l="en">If something doesn’t work</span></h2>
+<details><summary><span data-l="de">Google schreibt, die App ist nicht verfügbar</span><span data-l="en">Google says the app isn’t available</span></summary><p data-l="de">Meist fehlt Schritt 1, oder im Browser ist ein anderes Google-Konto aktiv als im Play Store. Tritt der Gruppe mit dem Konto aus dem Play Store bei, warte ein paar Minuten und versuche es noch einmal.</p><p data-l="en">Usually step 1 is missing, or your browser uses a different Google account than the Play Store. Join the group with your Play Store account, wait a few minutes and try again.</p></details>
+<details><summary><span data-l="de">In welchen Ländern geht der Test?</span><span data-l="en">Which countries can take part?</span></summary><p data-l="de">In Deutschland, Österreich, der Schweiz und Thailand. Es zählt das Land, das in deinem Play Store eingestellt ist.</p><p data-l="en">Germany, Austria, Switzerland and Thailand. What counts is the country set in your Play Store.</p></details>
+<details><summary><span data-l="de">Geht es auch mit dem iPhone?</span><span data-l="en">Does it work on iPhone?</span></summary><p data-l="de">Nein, im Moment nur mit Android-Handys ab Version 8.</p><p data-l="en">No, only on Android phones with version 8 or later for now.</p></details>
+<details><summary><span data-l="de">Wer sieht, dass ich mitmache?</span><span data-l="en">Who can see that I’m taking part?</span></summary><p data-l="de">Die Mitgliederliste sehen nur Mitglieder der Gruppe. Austreten kannst du dort jederzeit.</p><p data-l="en">Only members of the group can see the member list. You can leave at any time.</p></details>
+<p class="k">Siam Smart Apps · <a style="color:var(--link)" href="mailto:siamsmartapps@gmail.com">siamsmartapps@gmail.com</a> · <span data-l="de">Danke, dass du hilfst!</span><span data-l="en">Thank you for helping!</span></p></section>
+<script>{
+// Nach Googles Freigabe je App auf true stellen / set to true per app once Google has approved it
+const live={'com.siamsmartapps.butler':true,'com.siamsmartapps.travelexplorer':true};
+const root=document.documentElement,two=(d,e)=>`<span data-l="de">${d}</span><span data-l="en">${e}</span>`;
+for(const el of document.querySelectorAll('[data-app]')){const id=el.dataset.app,n=el.dataset.n;
+ el.innerHTML=live[id]?`<a class="b" href="https://play.google.com/apps/testing/${id}">${two(n+' herunterladen','Download '+n)}</a>`:`<div class="b off">${two('Startet bald. Google prüft die App noch.','Starting soon. Google is still reviewing the app.')}</div>`}
+const set=l=>{root.lang=l;for(const x of['de','en'])document.getElementById(x).setAttribute('aria-pressed',x===l);try{localStorage.lang=l}catch{}};
+for(const x of['de','en'])document.getElementById(x).addEventListener('click',()=>set(x));
+let s;try{s=localStorage.lang}catch{}set(s==='de'||s==='en'?s:/^de/i.test(navigator.language||'de')?'de':'en');
+}</script></body></html>
