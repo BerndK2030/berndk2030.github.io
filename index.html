@@ -38,7 +38,13 @@ li p{margin:0 0 12px}
 .t .b{background:var(--teal)}
 .b:focus-visible,button:focus-visible,summary:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
 .b.off{background:none;color:var(--ink);border:2px dashed currentColor;font-weight:600;font-size:18px}
-.k{font-size:16px;margin:10px 0 0}
+.k,li p.k{font-size:16px;margin:10px 0 0}
+.m{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:420px;margin:0 0 16px}
+.m>div{position:relative;background:#fff;color:#1f1f1f;border-radius:14px;padding:16px 12px 12px;min-height:150px;font-size:14px;line-height:1.3;border:1px solid #c4cfdd}
+.m i{position:absolute;top:-8px;left:-8px;width:30px;height:30px;border-radius:50%;background:var(--sun);color:#0b1f3a;font:800 17px/30px Figtree,sans-serif;text-align:center}
+.m b{display:block;margin-bottom:8px}.m u{display:block;text-decoration:none;font-weight:700;color:#0055c9;border:2px solid #0055c9;outline:3px solid var(--sun);border-radius:8px;padding:6px 4px;text-align:center}
+.m s{display:block;height:8px;border-radius:4px;background:#dfe5ec;margin-top:12px}.m s+s{width:60%}
+.m .d{background:#8b929b}.m .d p{background:#fff;border-radius:10px;padding:10px;margin:0}.m .d s{margin:0 0 10px}
 section{padding-block:28px}
 .fact{background:var(--teal);color:#fff}.fact .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px 32px}
 .fact b{display:block;font-size:34px;line-height:1.1;font-weight:800}
@@ -59,9 +65,10 @@ details p{margin:0 0 14px 28px;max-width:40em}
 <main class="in"><ol>
 <li class="s"><div class="g" aria-hidden="true"><svg width="44" height="44" viewBox="0 0 44 44" fill="#0b1f3a"><circle cx="15" cy="14" r="7"/><circle cx="31" cy="16" r="5.5"/><path d="M2 38c0-9 5-14 13-14s13 5 13 14zM31 38c0-6-1.500-10-4-12.500 9-2.500 15 3 15 12.500z"/></svg></div><div>
 <h2><span data-l="de">1. Der Testgruppe beitreten</span><span data-l="en">1. Join the tester group</span><span data-l="th">1. เข้าร่วมกลุ่มผู้ทดสอบ</span></h2>
-<p data-l="de">Tippe auf „Gruppe beitreten“. Nimm dabei das Google-Konto, mit dem du auch im Play Store angemeldet bist.</p>
-<p data-l="en">Tap “Join group”. Use the same Google account you use in the Play Store.</p><p data-l="th">กด “เข้าร่วมกลุ่ม” โดยใช้บัญชี Google เดียวกับที่ใช้ใน Play Store</p>
-<a class="b" href="https://groups.google.com/g/butler-tester"><span data-l="de">Gruppe öffnen</span><span data-l="en">Open the group</span><span data-l="th">เปิดกลุ่ม</span></a></div></li>
+<p data-l="de">Tippe auf der Google-Seite <strong>zweimal</strong> auf „Gruppe beitreten“: erst oben, dann im Fenster. Mehr musst du dort nicht ausfüllen.</p>
+<p data-l="en">On the Google page, tap “Join group” <strong>twice</strong>: first at the top, then in the pop-up. You don’t need to fill in anything else.</p><p data-l="th">ในหน้าของ Google ให้กด “เข้าร่วมกลุ่ม” <strong>2 ครั้ง</strong>: ครั้งแรกด้านบน แล้วกดอีกครั้งในหน้าต่างที่เปิดขึ้น ไม่ต้องกรอกอะไรเพิ่ม</p>
+<div class="m" aria-hidden="true"><div><i>1</i><b>Butler-Tester</b><u><span data-l="de">Gruppe beitreten</span><span data-l="en">Join group</span><span data-l="th">เข้าร่วมกลุ่ม</span></u><s></s><s></s></div><div class="d"><i>2</i><p><b>Butler-Tester</b><s></s><s></s><u><span data-l="de">Gruppe beitreten</span><span data-l="en">Join group</span><span data-l="th">เข้าร่วมกลุ่ม</span></u></p></div></div>
+<a class="b" target="_blank" rel="noopener" href="https://groups.google.com/g/butler-tester"><span data-l="de">Gruppe beitreten</span><span data-l="en">Join group</span><span data-l="th">เข้าร่วมกลุ่ม</span></a><p class="k" data-l="de">Google zeigt zuerst „Sie sind nicht berechtigt“? Das ist normal und verschwindet nach dem Beitritt. Nimm das Google-Konto, mit dem du auch im Play Store angemeldet bist.</p><p class="k" data-l="en">Google first says you don’t have permission? That’s normal and goes away once you’ve joined. Use the same Google account as in your Play Store.</p><p class="k" data-l="th">ถ้า Google แจ้งว่าคุณไม่มีสิทธิ์เข้าถึง ไม่ต้องกังวล ข้อความนี้จะหายไปหลังเข้าร่วมกลุ่ม กรุณาใช้บัญชี Google เดียวกับที่ใช้ใน Play Store</p></div></li>
 <li class="s"><img src="/butler-icon.webp" alt=""><div>
 <h2>2. Smartphone Butler</h2>
 <p data-l="de">Macht das Handy einfach: große Knöpfe, Notruf, vorgelesene Erinnerungen und Schutz vor Betrug.</p>
@@ -87,11 +94,13 @@ details p{margin:0 0 14px 28px;max-width:40em}
 <details><summary><span data-l="de">Wer sieht, dass ich mitmache?</span><span data-l="en">Who can see that I’m taking part?</span><span data-l="th">ใครเห็นบ้างว่าฉันเข้าร่วม?</span></summary><p data-l="de">Die Mitgliederliste sehen nur Mitglieder der Gruppe. Austreten kannst du dort jederzeit.</p><p data-l="en">Only members of the group can see the member list. You can leave at any time.</p><p data-l="th">เฉพาะสมาชิกในกลุ่มเท่านั้นที่เห็นรายชื่อสมาชิก คุณออกจากกลุ่มได้ทุกเมื่อ</p></details>
 <p class="k">Siam Smart Apps · <a style="color:var(--link)" href="mailto:siamsmartapps@gmail.com">siamsmartapps@gmail.com</a> · <span data-l="de">Danke, dass du hilfst!</span><span data-l="en">Thank you for helping!</span><span data-l="th">ขอบคุณที่ช่วยเรา!</span></p></section>
 <script>{
+// LINE öffnet Links in einem eigenen Fenster ohne Google-Anmeldung: dort in den normalen Browser wechseln
+if(/ Line\//i.test(navigator.userAgent)&&!/openExternalBrowser/.test(location.search))location.replace(location.pathname+'?openExternalBrowser=1');
 // Nach Googles Freigabe je App auf true stellen / set to true per app once Google has approved it
 const live={'com.siamsmartapps.butler':true,'com.siamsmartapps.travelexplorer':true};
 const root=document.documentElement,two=(d,e,t)=>`<span data-l="de">${d}</span><span data-l="en">${e}</span><span data-l="th">${t}</span>`;
 for(const el of document.querySelectorAll('[data-app]')){const id=el.dataset.app,n=el.dataset.n;
- el.innerHTML=live[id]?`<a class="b" href="https://play.google.com/apps/testing/${id}">${two(n+' herunterladen','Download '+n,'ดาวน์โหลด '+n)}</a>`:`<div class="b off">${two('Startet bald. Google prüft die App noch.','Starting soon. Google is still reviewing the app.','เร็ว ๆ นี้ Google กำลังตรวจสอบแอป')}</div>`}
+ el.innerHTML=live[id]?`<a class="b" target="_blank" rel="noopener" href="https://play.google.com/apps/testing/${id}">${two(n+' herunterladen','Download '+n,'ดาวน์โหลด '+n)}</a>`:`<div class="b off">${two('Startet bald. Google prüft die App noch.','Starting soon. Google is still reviewing the app.','เร็ว ๆ นี้ Google กำลังตรวจสอบแอป')}</div>`}
 const set=l=>{root.lang=l;for(const x of['de','en','th'])document.getElementById(x).setAttribute('aria-pressed',x===l);try{localStorage.lang=l}catch{}};
 for(const x of['de','en','th'])document.getElementById(x).addEventListener('click',()=>set(x));
 let s;try{s=localStorage.lang}catch{}set(['de','en','th'].includes(s)?s:(/^(de|th)/i.exec(navigator.language||'de')||['en'])[0].toLowerCase());
