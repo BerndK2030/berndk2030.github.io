@@ -101,7 +101,7 @@ if(/ Line\//i.test(navigator.userAgent)&&!/openExternalBrowser/.test(location.se
 // Nach Googles Freigabe je App auf true stellen / set to true per app once Google has approved it
 const live={'com.siamsmartapps.butler':true,'com.siamsmartapps.travelexplorer':true,'com.siamsmartapps.rumpelmine':true};
 // Testerzahlen aus der Play Console, bei jeder Zählung hier ändern
-const stand='2026-12-29',tester={'com.siamsmartapps.butler':6,'com.siamsmartapps.travelexplorer':6,'com.siamsmartapps.rumpelmine':1};
+const stand='2026-12-30',tester={'com.siamsmartapps.butler':6,'com.siamsmartapps.travelexplorer':6,'com.siamsmartapps.rumpelmine':2};
 const root=document.documentElement,two=(d,e,t)=>`<span data-l="de">${d}</span><span data-l="en">${e}</span><span data-l="th">${t}</span>`;
 for(const el of document.querySelectorAll('[data-app]')){const id=el.dataset.app,n=el.dataset.n;
  el.innerHTML=live[id]?`<a class="b" target="_blank" rel="noopener" href="https://play.google.com/apps/testing/${id}">${two(n+' herunterladen','Download '+n,'ดาวน์โหลด '+n)}</a>`:`<div class="b off">${two('Startet bald. Google prüft die App noch.','Starting soon. Google is still reviewing the app.','เร็ว ๆ นี้ Google กำลังตรวจสอบแอป')}</div>`}
