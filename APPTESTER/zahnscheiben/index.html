@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zahnscheiben-Konstrukteur testen</title>
+<meta name="description" content="Zahnriemenscheiben am Handy konstruieren, mit fertiger Zeichnung. Tester gesucht · Design timing belt pulleys on your phone. Testers wanted">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Siam Smart Apps">
+<meta property="og:title" content="Zahnscheiben-Konstrukteur: Tester gesucht"><meta property="og:description" content="Zahnriemenscheiben am Handy konstruieren: Maße wählen, in 3D ansehen, fertige Zeichnung als PDF, DXF und STEP.">
+<meta property="og:url" content="https://berndk2030.github.io/APPTESTER/zahnscheiben/"><meta property="og:image" content="https://berndk2030.github.io/APPTESTER/zahnscheiben/vorschau.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1024"><meta property="og:image:height" content="500"><meta property="og:image:alt" content="Zahnscheiben-Konstrukteur">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="symbol.webp">
+<style>@font-face{font-family:Figtree;src:url(/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light;--ink:#0b1f3a;--blue:#1139c9;--line:#c9d6ee;--pale:#eef3fd}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+[data-l]{display:none}:root[lang=de] [data-l=de],:root[lang=en] [data-l=en]{display:block}:root[lang=de] span[data-l=de],:root[lang=en] span[data-l=en]{display:inline}
+.in{max-width:1080px;margin:auto;padding-inline:20px}
+header{background:linear-gradient(#dfe7f7 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,#dfe7f7 1px,transparent 1px) 0 0/28px 28px,#fff;border-bottom:1px solid var(--line)}
+nav{display:flex;gap:8px;padding-top:16px}
+button{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid var(--blue);background:#fff;color:var(--blue);cursor:pointer}button[aria-pressed=true]{background:var(--blue);color:#fff}
+header .in{padding-bottom:36px}.kopf{display:grid;gap:28px}
+h1{font-size:clamp(33px,6.4vw,54px);line-height:1.08;font-weight:800;margin:30px 0 14px;text-wrap:balance}
+h2{font-size:clamp(26px,4vw,34px);line-height:1.15;font-weight:800;margin:0 0 16px;text-wrap:balance}h3{font-size:21px;line-height:1.25;font-weight:800;margin:0 0 6px}
+p{margin:0 0 14px;max-width:40em}header p{font-size:20px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 24px;border-radius:10px;background:var(--blue);color:#fff;font-weight:800;font-size:19px;text-decoration:none;text-align:center;line-height:1.2}
+.b:focus-visible,button:focus-visible,summary:focus-visible,.reihe:focus-visible{outline:4px solid #ffb300;outline-offset:3px}
+a{color:var(--blue)}a.b{color:#fff}
+.h{border:8px solid var(--ink);border-radius:26px;width:100%;height:auto;display:block;background:#fff}
+.kopf .h{max-width:280px;margin:auto}
+@media(min-width:800px){.kopf{grid-template-columns:1.35fr 1fr;align-items:center}}
+section{padding-block:44px}
+.reihe{display:grid;grid-auto-flow:column;grid-auto-columns:min(70vw,250px);gap:22px;overflow-x:auto;padding:4px 20px 14px;margin-inline:-20px;scroll-snap-type:x proximity;scroll-padding:20px}
+.reihe figure{margin:0;scroll-snap-align:start}figcaption{font-weight:600;margin-top:12px;line-height:1.35}
+@media(min-width:1080px){.reihe{grid-auto-columns:1fr}}
+.blass{background:var(--pale);border-block:1px solid var(--line)}
+ul{margin:0;padding-left:22px;max-width:44em}li{margin-bottom:8px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:28px}ol>li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:0 16px;margin:0}ol>li>i{width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;font:800 21px/46px Figtree,sans-serif;text-align:center}ol h3{padding-top:9px}ol .b{margin:4px 0 14px}
+.k{font-size:16px}
+.pc{display:grid;gap:26px}.pc img.q{width:100%;height:auto;border:1px solid #9fb2d6;border-radius:8px;display:block}@media(min-width:800px){.pc{grid-template-columns:1fr 1.25fr;align-items:center}}
+details{border-top:1px solid var(--line);padding:4px 0}summary{font-weight:600;min-height:48px;display:flex;align-items:center;cursor:pointer}summary::before{content:"+";font-weight:800;width:28px;flex:none;color:var(--blue)}details[open] summary::before{content:"–"}details p{margin-left:28px}
+footer{border-top:1px solid var(--line);padding-block:22px;font-size:16px}
+:root[lang=de] img[data-l=de],:root[lang=en] img[data-l=en]{display:block}:root[lang=de] img[data-l=en],:root[lang=en] img[data-l=de]{display:none}
+</style></head><body>
+<header><div class="in"><nav aria-label="Sprache / Language"><button id="de" aria-pressed="true">Deutsch</button><button id="en" aria-pressed="false">English</button></nav>
+<div class="kopf"><div><h1><span data-l="de">Zahnscheiben am Handy konstruieren, mit fertiger Zeichnung</span><span data-l="en">Design timing belt pulleys on your phone, drawing included</span></h1>
+<p data-l="de">Der Zahnscheiben-Konstrukteur ist für Konstrukteure, Zerspaner und Instandhalter. Wir suchen Leute vom Fach, die ihn vor dem Start testen.</p>
+<p data-l="en">Timing Pulley Designer is made for design engineers, machinists and maintenance teams. We are looking for people in the trade to test it before launch.</p>
+<a class="b" href="#mitmachen"><span data-l="de">Als Tester mitmachen</span><span data-l="en">Become a tester</span></a></div>
+<div><img class="h" data-l="de" src="de-1.webp" width="520" height="907" alt="App mit einer Zahnscheibe in 3D"><img class="h" data-l="en" src="en-1.webp" width="520" height="907" alt="App showing a pulley in 3D"></div></div></div></header>
+<main>
+<section class="in"><h2><span data-l="de">Was die App kann</span><span data-l="en">What the app does</span></h2>
+<div class="reihe" tabindex="0" role="group" aria-label="App-Ansichten / Screenshots">
+<figure><img class="h" loading="lazy" data-l="de" src="de-4.webp" width="520" height="907" alt="Profil eintragen"><img class="h" loading="lazy" data-l="en" src="en-4.webp" width="520" height="907" alt="Entering a tooth profile"><figcaption><span data-l="de">20 Profile (T, AT, HTD, STD, Zoll) oder dein eigenes</span><span data-l="en">20 profiles (T, AT, HTD, STD, imperial) or your own</span></figcaption></figure>
+<figure><img class="h" loading="lazy" data-l="de" src="de-2.webp" width="520" height="907" alt="Antrieb mit Riemen"><img class="h" loading="lazy" data-l="en" src="en-2.webp" width="520" height="907" alt="Drive with belt"><figcaption><span data-l="de">Antrieb mit Riemen: Übersetzung, Achsabstand, Umfangskraft</span><span data-l="en">Belt drive: ratio, centre distance, peripheral force</span></figcaption></figure>
+<figure><img class="h" loading="lazy" data-l="de" src="de-3.webp" width="520" height="907" alt="Fertige Zeichnung"><img class="h" loading="lazy" data-l="en" src="en-3.webp" width="520" height="907" alt="Finished drawing"><figcaption><span data-l="de">Zeichnung als PDF und DXF, 3D-Datei als STEP und STL</span><span data-l="en">Drawing as PDF and DXF, 3D file as STEP and STL</span></figcaption></figure>
+</div>
+<ul style="margin-top:22px">
+<li><span data-l="de">Nabe, Bordscheiben, Passfedernut, Taper-Buchse, Lagersitz, Lochkreis und Gravur einstellen</span><span data-l="en">Set hub, flanges, keyway, taper bush, bearing seat, bolt circle and engraving</span></li>
+<li><span data-l="de">Alte Scheibe bestimmen: Zähne zählen, Außendurchmesser messen, die App nennt die passenden Profile</span><span data-l="en">Identify an old pulley: count the teeth, measure the outside diameter, and the app lists the matching profiles</span></li>
+<li><span data-l="de">Anfrage mit Zeichnung und Stückliste vorbereiten und selbst per E-Mail oder WhatsApp verschicken</span><span data-l="en">Prepare a quote request with drawing and parts list, then send it yourself by email or WhatsApp</span></li>
+</ul></section>
+<section class="blass"><div class="in pc"><div><h2><span data-l="de">Das Windows-Programm gehört dazu</span><span data-l="en">The Windows program is included</span></h2>
+<p data-l="de">Mit der Vollversion bekommst du die App und das Programm für deinen Windows-PC. Du zahlst einmal, kein Abo. Den Schlüssel für den PC gibt dir die App.</p><p data-l="en">The full version covers the app and the program for your Windows PC. You pay once, no subscription. The app gives you the key for your PC.</p>
+<p data-l="de">Im Test kann noch niemand kaufen. Ansehen und ausprobieren kannst du das Programm schon jetzt, nur Dateien speichern geht dort ohne Schlüssel nicht.</p><p data-l="en">Nobody can buy it during the test. You can already open and try the program, but it won’t save files without a key.</p>
+<p><a href="/zahnscheiben/"><span data-l="de">Windows-Programm ansehen</span><span data-l="en">Open the Windows program</span></a></p></div>
+<div><img class="q" loading="lazy" data-l="de" src="pc-de.webp" width="1280" height="760" alt="Programm auf dem Windows-PC"><img class="q" loading="lazy" data-l="en" src="pc-en.webp" width="1280" height="760" alt="Program on a Windows PC"></div></div></section>
+<section class="in" id="mitmachen"><h2><span data-l="de">So machst du mit</span><span data-l="en">How to join</span></h2>
+<p data-l="de">Du brauchst ein Android-Handy ab Version 10. Öffne diese Seite am besten direkt dort.</p><p data-l="en">You need a phone with Android 10 or later. It is easiest to open this page on that phone.</p>
+<ol style="margin-top:24px">
+<li><i>1</i><div><h3><span data-l="de">Der Testgruppe beitreten</span><span data-l="en">Join the tester group</span></h3><a class="b" target="_blank" rel="noopener" href="https://groups.google.com/g/butler-tester"><span data-l="de">Gruppe beitreten</span><span data-l="en">Join group</span></a>
+<p data-l="de">Tippe auf der Google-Seite zweimal auf „Gruppe beitreten“: erst oben, dann im Fenster. Die Gruppe heißt „Butler-Tester“ und gilt für alle unsere Apps.</p><p data-l="en">On the Google page, tap “Join group” twice: first at the top, then in the pop-up. The group is called “Butler-Tester” and covers all our apps.</p>
+<p class="k" data-l="de">Google zeigt zuerst „Sie sind nicht berechtigt“? Das verschwindet nach dem Beitritt. Nimm das Google-Konto aus deinem Play Store.</p><p class="k" data-l="en">Google first says you don’t have permission? That goes away once you’ve joined. Use the Google account from your Play Store.</p></div></li>
+<li><i>2</i><div><h3><span data-l="de">App installieren</span><span data-l="en">Install the app</span></h3><a class="b" target="_blank" rel="noopener" href="https://play.google.com/apps/testing/com.siamsmartapps.zahnscheiben"><span data-l="de">App herunterladen</span><span data-l="en">Download the app</span></a>
+<p data-l="de">Tippe auf der Google-Seite auf „Tester werden“ und danach auf den Link zum Play Store.</p><p data-l="en">On the Google page, tap “Become a tester”, then the link to the Play Store.</p></div></li>
+<li><i>3</i><div><h3><span data-l="de">14 Tage installiert lassen</span><span data-l="en">Keep it for 14 days</span></h3><p data-l="de">Google verlangt 12 Tester, die 14 Tage dabeibleiben. Konstruiere in der Zeit eine Scheibe, die du wirklich kennst, und schreib uns, ob Maße und Zeichnung stimmen.</p><p data-l="en">Google asks for 12 testers who stay for 14 days. During that time, design a pulley you know well and tell us whether the dimensions and the drawing are right.</p></div></li>
+</ol></section>
+<section class="in" style="padding-top:0"><h2><span data-l="de">Häufige Fragen</span><span data-l="en">Questions</span></h2>
+<details><summary><span data-l="de">Was kostet der Test?</span><span data-l="en">What does the test cost?</span></summary><p data-l="de">Nichts. Du kannst 30 Tage lang alles in der App nutzen. Danach wird nichts abgebucht.</p><p data-l="en">Nothing. You can use everything in the app for 30 days. Nothing is charged afterwards.</p></details>
+<details><summary><span data-l="de">Google schreibt, die App ist nicht verfügbar</span><span data-l="en">Google says the app isn’t available</span></summary><p data-l="de">Meist fehlt Schritt 1, oder im Browser ist ein anderes Google-Konto aktiv als im Play Store. Tritt der Gruppe mit dem Konto aus dem Play Store bei und versuche es nach ein paar Minuten noch einmal.</p><p data-l="en">Usually step 1 is missing, or your browser uses a different Google account than the Play Store. Join the group with your Play Store account and try again after a few minutes.</p></details>
+<details><summary><span data-l="de">Kann ich nach der Zeichnung direkt fertigen?</span><span data-l="en">Can I manufacture straight from the drawing?</span></summary><p data-l="de">Vergleiche Maße und Werte vorher mit dem Datenblatt deines Riemens. Die Berechnung ist eine Vorauslegung. Woher die Maße der Zahnlücken stammen, steht in der App.</p><p data-l="en">First check dimensions and values against the data sheet of your belt. The calculation is a preliminary design. The app lists the sources for the tooth gap dimensions.</p></details>
+<details><summary><span data-l="de">Was passiert mit meinen Daten?</span><span data-l="en">What happens to my data?</span></summary><p data-l="de">Deine Konstruktionen bleiben auf deinem Gerät, bis du selbst etwas verschickst. In der Testgruppe sehen nur Mitglieder, wer dabei ist.</p><p data-l="en">Your designs stay on your device until you send something yourself. Only members of the tester group can see who is in it.</p></details>
+</section></main>
+<footer><div class="in">Siam Smart Apps · <a href="mailto:siamsmartapps@gmail.com">siamsmartapps@gmail.com</a></div></footer>
+<script>{
+if(/ Line\//i.test(navigator.userAgent)&&!/openExternalBrowser/.test(location.search))location.replace(location.pathname+'?openExternalBrowser=1');
+const r=document.documentElement,set=l=>{r.lang=l;document.title=l==='de'?'Zahnscheiben-Konstrukteur testen':'Test Timing Pulley Designer';for(const x of['de','en'])document.getElementById(x).setAttribute('aria-pressed',x===l)};
+for(const x of['de','en'])document.getElementById(x).addEventListener('click',()=>{set(x);try{localStorage.zsl=x}catch{}});
+let s;try{s=localStorage.zsl}catch{}set(s==='de'||s==='en'?s:/^de/i.test(navigator.language||'de')?'de':'en');
+}</script></body></html>
