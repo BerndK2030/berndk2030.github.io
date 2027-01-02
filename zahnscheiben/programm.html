@@ -75,10 +75,10 @@ textarea{font:inherit;width:100%;border:var(--bw) solid var(--ra);border-radius:
 <div class="z"><a href="https://claude.ai/artifact/Gtp4YYYZp2tCEtDueeu96s" target="_blank" rel="noopener">Datenschutz</a><button id="inz">Schließen</button></div></dialog>
 <dialog id="lid" aria-labelledby="lit"><h2 id="lit">Programm freischalten</h2>
 <p>Dieses Programm gehört zur Vollversion der Android-App „Zahnscheiben-Konstrukteur“. Ohne Schlüssel kannst du alles ansehen und ausprobieren, aber keine Dateien ausgeben.</p>
-<p>1. Tippe in der Android-App im Menü auf „Windows-Programm“ und gib dort diesen PC-Code ein:</p><p class="code" id="lic" data-eigen></p>
-<p>2. Die App zeigt dir den Schlüssel für diesen PC. Trage ihn hier ein:</p>
-<label for="lik">Schlüssel</label><input id="lik" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX" data-eigen>
-<p id="lii" role="status"></p><div class="z"><button id="lis" class="p">Freischalten</button><button id="liz">Schließen</button></div></dialog>
+<p><b>1. Am Handy</b></p><p>Öffne die Android-App, tippe im Menü auf „Windows-Programm“ und gib dort diesen PC-Code ein:</p><p class="code" id="lic" data-eigen></p>
+<p><b>2. Hier am PC</b></p><p>Die App zeigt dir danach einen Schlüssel mit 16 Zeichen. Trage ihn hier ein:</p>
+<label for="lik">Schlüssel vom Handy</label><input id="lik" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX" data-eigen>
+<p id="lii" class="rot" role="status"></p><div class="z"><button id="lis" class="p">Freischalten</button><button id="liz">Schließen</button></div></dialog>
 <dialog id="kad" aria-labelledby="kadt"><h2 id="kadt">Vollversion</h2><p id="kas"></p>
 <p>Die Vollversion kaufst du einmal, es gibt kein Abo. Enthalten sind alle Dateien ohne Begrenzung und das Programm für deinen Windows-PC mit eigenem Schlüssel.</p>
 <p>Ohne Vollversion kannst du nach der Testzeit weiter konstruieren, ansehen und deine Scheiben sichern.</p>
@@ -533,8 +533,11 @@ const EN={
 "Kauf wiederherstellen":"Restore purchase",
 "Kauf ausprobieren (kostet nichts)":"Try the purchase (free of charge)",
 "Dieses Programm gehört zur Vollversion der Android-App „Zahnscheiben-Konstrukteur“. Ohne Schlüssel kannst du alles ansehen und ausprobieren, aber keine Dateien ausgeben.":"This program belongs to the full version of the Android app “Timing Pulley Designer”. Without a key you can view and try everything, but not export files.",
-"#. Tippe in der Android-App im Menü auf „Windows-Programm“ und gib dort diesen PC-Code ein:":"#. In the Android app, tap “Windows program” in the menu and enter this PC code:",
-"#. Die App zeigt dir den Schlüssel für diesen PC. Trage ihn hier ein:":"#. The app shows you the key for this PC. Enter it here:",
+"#. Am Handy":"#. On your phone","#. Hier am PC":"#. Here on the PC","Schlüssel vom Handy":"Key from your phone",
+"Öffne die Android-App, tippe im Menü auf „Windows-Programm“ und gib dort diesen PC-Code ein:":"Open the Android app, tap “Windows program” in the menu and enter this PC code there:",
+"Die App zeigt dir danach einen Schlüssel mit # Zeichen. Trage ihn hier ein:":"The app then shows you a key with # characters. Enter it here:",
+"Das ist der PC-Code. Gib ihn am Handy in der App ein, dort bekommst du den Schlüssel.":"This is the PC code. Enter it in the app on your phone, there you get the key.",
+"Der Schlüssel hat # Zeichen. Du bekommst ihn am Handy in der App, im Menü unter „Windows-Programm“.":"The key has # characters. You get it in the app on your phone, in the menu under “Windows program”.",
 "Die Vollversion kaufst du einmal, es gibt kein Abo. Enthalten sind alle Dateien ohne Begrenzung und das Programm für deinen Windows-PC mit eigenem Schlüssel.":"You buy the full version once, there is no subscription. It includes all files without limits and the program for your Windows PC with its own key.",
 "Ohne Vollversion kannst du nach der Testzeit weiter konstruieren, ansehen und deine Scheiben sichern.":"Without the full version you can still design, view and back up your pulleys after the trial.",
 "#. Installieren":"#. Install",
@@ -1536,7 +1539,7 @@ function vollZeigen(){$('voll').hidden=FASSUNG==='pc'?frei():FASSUNG!=='app';if(
   $('apr').textContent=a.wechsel===undefined?'':!a.pc?'':a.wechsel?`Neuer PC? Du kannst den Schlüssel noch ${a.wechsel}-mal für einen anderen PC holen.`:'Der Schlüssel wurde schon für drei PCs ausgegeben. Weitere gibt die App nicht aus.';}else $('voll').textContent='Programm freischalten';}
 function vollFragen(){vollZeigen();if(FASSUNG==='app'){if(appStand().voll){$('api').textContent='';$('apx').textContent='';$('apd').showModal();}else{$('kai').textContent='';$('kad').showModal();}}else{$('lic').textContent=pcCode;$('lii').textContent=pcCode?'':'Dieser Browser speichert hier nichts, deshalb fehlt der PC-Code. Bitte kein privates Fenster benutzen.';$('lid').showModal();}}
 $('voll').onclick=vollFragen;for(const[z,d]of[['liz','lid'],['kaz','kad'],['apz','apd'],['inz','ind']])$(z).onclick=()=>$(d).close();
-$('lis').onclick=()=>{const k=$('lik').value;if(pcCode&&LIZ.passt(pcCode,k)){if(!schreib('zs-lizenz',LIZ.rein(k))){$('lii').textContent='Speichern ist in diesem Browser nicht möglich.';return;}$('lid').close();vollZeigen();sag('Freigeschaltet. Das Programm ist jetzt ohne Einschränkung nutzbar.');}else $('lii').textContent='Der Schlüssel passt nicht zu diesem PC. Bitte PC-Code und Schlüssel noch einmal vergleichen.';};
+$('lis').onclick=()=>{const k=$('lik').value;if(pcCode&&LIZ.passt(pcCode,k)){if(!schreib('zs-lizenz',LIZ.rein(k))){$('lii').textContent='Speichern ist in diesem Browser nicht möglich.';return;}$('lid').close();vollZeigen();sag('Freigeschaltet. Das Programm ist jetzt ohne Einschränkung nutzbar.');}else $('lii').textContent=pcCode&&LIZ.rein(k)===LIZ.rein(pcCode)?'Das ist der PC-Code. Gib ihn am Handy in der App ein, dort bekommst du den Schlüssel.':LIZ.rein(k).length!==16?'Der Schlüssel hat 16 Zeichen. Du bekommst ihn am Handy in der App, im Menü unter „Windows-Programm“.':'Der Schlüssel passt nicht zu diesem PC. Bitte PC-Code und Schlüssel noch einmal vergleichen.';};
 $('kak').onclick=()=>{$('kai').textContent=window.ZSApp.kaufen()?'':'Google Play ist gerade nicht erreichbar. Bitte später noch einmal versuchen.';};
 $('kaw').onclick=()=>{$('kai').textContent='Google Play wird gefragt. Ein früherer Kauf mit diesem Google-Konto erscheint gleich.';window.ZSApp.pruefen();};
 window.zsNeu=()=>{vollZeigen();if(appStand().voll&&$('kad').open){$('kad').close();sag('Danke! Die Vollversion ist freigeschaltet. Das Windows-Programm findest du im Menü.');}};
