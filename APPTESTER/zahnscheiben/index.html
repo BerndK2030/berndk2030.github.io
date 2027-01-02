@@ -83,5 +83,5 @@ footer{border-top:1px solid var(--line);padding-block:22px;font-size:16px}
 if(/ Line\//i.test(navigator.userAgent)&&!/openExternalBrowser/.test(location.search))location.replace(location.pathname+'?openExternalBrowser=1');
 const r=document.documentElement,set=l=>{r.lang=l;document.title=l==='de'?'Zahnscheiben-Konstrukteur testen':'Test Timing Pulley Designer';for(const x of['de','en'])document.getElementById(x).setAttribute('aria-pressed',x===l)};
 for(const x of['de','en'])document.getElementById(x).addEventListener('click',()=>{set(x);try{localStorage.zsl=x}catch{}});
-let s;try{s=localStorage.zsl}catch{}set(s==='de'||s==='en'?s:/^de/i.test(navigator.language||'de')?'de':'en');
+let s=new URLSearchParams(location.search).get('sprache');if(!s)try{s=localStorage.zsl}catch{}set(s==='de'||s==='en'?s:/^de/i.test(navigator.language||'de')?'de':'en');
 }</script></body></html>
