@@ -1,5 +1,5 @@
 /* Läuft auch ohne Internet: gespeicherte Seite sofort zeigen, neue Fassung im Hintergrund holen. */
-const N = 'rollen-zuschnitt', S = ['', 'manifest.webmanifest', 'symbol-192.png', 'symbol-512.png'];
+const N = 'rollen-zuschnitt', S = ['', 'manifest.webmanifest', 'manifest-en.webmanifest', 'symbol-192.png', 'symbol-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(N).then(c => c.addAll(S.map(f => './' + f))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
